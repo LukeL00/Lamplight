@@ -1,6 +1,6 @@
 # Lamplight
 
-A bite-sized Bible study app. Lessons run along a sandy road through changing landscapes, guided by Wick, a small clay oil lamp. It shares its lesson engine with [Burrow](https://github.com/LukeL00/Burrow-).
+A bite-sized Bible study app. Lessons run down a path from night to dawn, and an oil lamp lights up for each one you finish. Your guide is Wick, a small clay lamp. It shares its lesson engine with [Burrow](https://github.com/LukeL00/Burrow-).
 
 - **Path:** 21 built-in lessons in two courses, "The Bible's big story" and "Parables of Jesus"
 - **Read:** the whole Bible, with verses you can tap to learn by heart or have explained
