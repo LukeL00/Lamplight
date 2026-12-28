@@ -10,7 +10,7 @@ A bite-sized Bible study app. Lessons run along a sandy road through changing la
 
 ## Installing it on a phone
 
-Open https://lukel00.github.io/lamplight/ in Chrome, then use the menu and choose **Add to Home screen**. Leave it open for a few seconds the first time so it can save the Bible for offline use (about 4 MB).
+Open https://lukel00.github.io/Lamplight/ in Chrome, then use the menu and choose **Add to Home screen**. Leave it open for a few seconds the first time so it can save the Bible for offline use (about 4 MB).
 
 ## What works where
 
